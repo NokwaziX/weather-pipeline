@@ -1,0 +1,25 @@
+time,temperature_c,precipitation_probability_pct,city,country
+2026-06-20 00:00:00,8.2,0,Johannesburg,South Africa
+2026-06-20 01:00:00,7.7,0,Johannesburg,South Africa
+2026-06-20 02:00:00,7.3,0,Johannesburg,South Africa
+2026-06-20 03:00:00,7.0,0,Johannesburg,South Africa
+2026-06-20 04:00:00,7.0,0,Johannesburg,South Africa
+2026-06-20 05:00:00,6.8,0,Johannesburg,South Africa
+2026-06-20 06:00:00,8.3,0,Johannesburg,South Africa
+2026-06-20 07:00:00,10.0,0,Johannesburg,South Africa
+2026-06-20 08:00:00,11.6,0,Johannesburg,South Africa
+2026-06-20 09:00:00,12.3,0,Johannesburg,South Africa
+2026-06-20 10:00:00,13.0,0,Johannesburg,South Africa
+2026-06-20 11:00:00,13.3,0,Johannesburg,South Africa
+2026-06-20 12:00:00,13.6,0,Johannesburg,South Africa
+2026-06-20 13:00:00,13.8,0,Johannesburg,South Africa
+2026-06-20 14:00:00,12.9,0,Johannesburg,South Africa
+2026-06-20 15:00:00,12.5,0,Johannesburg,South Africa
+2026-06-20 16:00:00,12.0,1,Johannesburg,South Africa
+2026-06-20 17:00:00,11.6,3,Johannesburg,South Africa
+2026-06-20 18:00:00,11.1,4,Johannesburg,South Africa
+2026-06-20 19:00:00,10.3,4,Johannesburg,South Africa
+2026-06-20 20:00:00,9.8,3,Johannesburg,South Africa
+2026-06-20 21:00:00,9.1,4,Johannesburg,South Africa
+2026-06-20 22:00:00,8.9,5,Johannesburg,South Africa
+2026-06-20 23:00:00,8.4,7,Johannesburg,South Africa
